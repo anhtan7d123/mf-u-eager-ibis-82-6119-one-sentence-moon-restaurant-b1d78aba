@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const review =
-  "The Earthrise view does heroic work for a dining room where my soup floated off the spoon, the silence made every chew deafening, and the check still charged an atmosphere fee.";
+  "Two stars for the Earthrise booth, zero for the pacing: my risotto took twenty minutes to settle onto the plate, and the busboy is still drifting toward the kitchen with my credit card.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", review, "utf8");
